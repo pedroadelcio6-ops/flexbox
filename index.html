@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FlexBox Avançado</title>
+
+<style>
+  *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+  }
+
+  body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #dfe9f3, #ffffff);
+    min-height: 100vh;
+  }
+
+  h1 {
+    text-align: center;
+    margin: 30px 0;
+  }
+
+  nav {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background: linear-gradient(90deg, #000, #434343);
+    padding: 20px;
+    flex-wrap: wrap;
+  }
+
+  nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    transition: 0.4s;
+  }
+
+  nav a:hover {
+    color: yellow;
+    transform: scale(1.1);
+  }
+
+  .container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin: 30px;
+  }
+
+  .item {
+    width: 120px;
+    height: 120px;
+    background: linear-gradient(135deg, royalblue, dodgerblue);
+    color: white;
+    font-size: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 12px;
+    transition: 0.5s;
+  }
+
+  .item:hover {
+    transform: scale(1.15) rotate(5deg);
+    background: linear-gradient(135deg, crimson, tomato);
+    box-shadow: 0 15px 25px rgba(220,20,60,0.5);
+  }
+
+  /* CARDS */
+
+  .cards {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin: 30px;
+  }
+
+  .card {
+    width: 260px;
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    display: flex;
+    flex-direction: column;
+    transition: 0.4s;
+  }
+
+  .card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 30px rgba(0,0,0,0.3);
+  }
+
+  .card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+  }
+
+  .card-content {
+    padding: 15px;
+    text-align: center;
+  }
+
+  .card-content h3 {
+    margin-bottom: 10px;
+  }
+
+  .card-content p {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 15px;
+  }
+
+  .btn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 25px;
+    background: linear-gradient(90deg, #00c6ff, #0072ff);
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+
+  .btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 15px rgba(0,114,255,0.5);
+  }
+
+  footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: black;
+    color: white;
+    height: 80px;
+    margin-top: 50px;
+  }
+
+  /* RESPONSIVIDADE */
+
+  @media (max-width: 768px) {
+    nav {
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .card {
+      width: 90%;
+    }
+  }
+
+</style>
+</head>
+
+<body>
+
+<nav>
+  <a href="#">Home</a>
+  <a href="#">Sobre</a>
+  <a href="#">Serviços</a>
+  <a href="#">Contato</a>
+</nav>
+
+<h1>Aprendendo FlexBox</h1>
+
+<div class="container">
+  <div class="item">1</div>
+  <div class="item">2</div>
+  <div class="item">3</div>
+  <div class="item">4</div>
+  <div class="item">5</div>
+  <div class="item">6</div>
+  <div class="item">7</div>
+  <div class="item">8</div>
+</div>
+
+<div class="cards">
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f" alt="Tecnologia">
+    <div class="card-content">
+      <h3>Card 1</h3>
+      <p>Aprendendo Flexbox e layout responsivo com CSS moderno.</p>
+      <button class="btn">Saiba Mais</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1501504905252-473c47e087f8" alt="Natureza">
+    <div class="card-content">
+      <h3>Card 2</h3>
+      <p>Design limpo com imagens e animações suaves.</p>
+      <button class="btn">Saiba Mais</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d" alt="Equipe">
+    <div class="card-content">
+      <h3>Card 3</h3>
+      <p>Organização de elementos com Flexbox na prática.</p>
+      <button class="btn">Saiba Mais</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085" alt="Código">
+    <div class="card-content">
+      <h3>Card 4</h3>
+      <p>Desenvolvimento web moderno com HTML e CSS.</p>
+      <button class="btn">Saiba Mais</button>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  Desenvolvido por SENAI JÁU
+</footer>
+
+</body>
+</html>
